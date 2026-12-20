@@ -1,0 +1,14 @@
+*.o
+*.obj
+*.exe
+*.out
+a.out
+build/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+
+.idea/
+.vscode/
+.DS_Store
